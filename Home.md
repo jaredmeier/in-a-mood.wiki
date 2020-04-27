@@ -1,4 +1,4 @@
-Welcome to the in a mood wiki! 
+Welcome to the In a Mood wiki! 
 
 Development documents:
 * [Background & Overview](https://github.com/jaredmeier/moodmap/wiki/Background-&-Overview)
