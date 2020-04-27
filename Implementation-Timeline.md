@@ -1,4 +1,5 @@
 * Monday: Project set-up and API basics research
+   * Goals: Functional project skeleton
 * Tuesday: Twitter API research & implementation
    * Goals: Collect tweets by locations
 * Wednesday: Natural Language API implementation & D3 research
