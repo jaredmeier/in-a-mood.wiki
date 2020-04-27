@@ -1,1 +1,1 @@
-moodmap is a website that tracks the collective mood of geographical areas across the United States. It uses Google Cloud Natural Language's sentiment analysis to interpret Tweets from varying locations. 
+In a Mood is a website that tracks the collective mood of geographical areas across the United States. It uses Google Cloud Natural Language's sentiment analysis to interpret Tweets from varying locations. 
